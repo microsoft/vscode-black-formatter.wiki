@@ -16,7 +16,7 @@ You will need the following tools and packages:
 
 Your project should now be ready to run and debug.
 
-# Linting Server
+# Formatting Server
 
 Most of the linting code is in `bundled/formatter/format_server.py`, look in that file for examples on how to work with Language Server Protocol. This file is launched by VS Code, this launch configuration is in `src/common/formatLS.ts`. These two files are the main files needed for this project to work.
 
