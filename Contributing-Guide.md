@@ -18,9 +18,9 @@ Your project should now be ready to run and debug.
 
 # Formatting Server
 
-Most of the linting code is in `bundled/formatter/format_server.py`, look in that file for examples on how to work with Language Server Protocol. This file is launched by VS Code, this launch configuration is in `src/common/formatLS.ts`. These two files are the main files needed for this project to work.
+Most of the linting code is in `bundled/tool/lsp_server.py`, look in that file for examples on how to work with Language Server Protocol. This file is launched by VS Code, this launch configuration is in `src/common/server.ts`. These two files are the main files needed for this project to work.
 
-Settings needed for this project are defined in `package.json`. These settings are generically read and passed to `format_server.py` via language server protocol. This is done in `src/extension.ts`
+Settings needed for this project are defined in `package.json`. These settings are generically read and passed to `lsp_server.py` via language server protocol. Settings are read in `src/common/settings.ts` and passed to server in `src/common/server.ts`.
 
 # Testing
 
