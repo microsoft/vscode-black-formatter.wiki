@@ -10,7 +10,7 @@ You will need the following tools and packages:
 * Create virtual environment, activate it, and install packages:
     * `python -m pip install nox flake8 black`
     * `python -m pip install -r src/test/python_tests/requirements.txt` 
-    * `nox --session bundled_libs_install` 
+    * `nox --session install_bundled_libs` 
 
 * Install npm packages by running `npm install ci`
 
