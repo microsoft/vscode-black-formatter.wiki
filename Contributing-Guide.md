@@ -28,4 +28,4 @@ To test the format server, we have a custom LSP client. See `src/test/python_tes
 
 # Building Package Locally
 
-To build the VSIX package to install teh extension and test locally, run this command `npm run package`
+To build the VSIX package to install the extension and test locally, run this command `npm run package`
