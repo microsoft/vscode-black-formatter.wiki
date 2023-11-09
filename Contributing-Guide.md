@@ -1,9 +1,9 @@
 # Requirements
 
 You will need the following tools and packages:
-* NodeJs : 14.19.0
+* NodeJs : 18.17.0
 * Npm : 8.5.0
-* python 3.7 : This is needed for bundled libs
+* python 3.8 : This is needed for bundled libs
 
 # Getting the project ready
 
@@ -25,3 +25,7 @@ Settings needed for this project are defined in `package.json`. These settings a
 # Testing
 
 To test the format server, we have a custom LSP client. See `src/test/python_tests/test_formatting.py` for examples on how to write tests for this project.
+
+# Building Package Locally
+
+To build the VSIX package to install teh extension and test locally, run this command `npm run package`
