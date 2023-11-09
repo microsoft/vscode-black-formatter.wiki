@@ -2,7 +2,7 @@
 
 You will need the following tools and packages:
 * NodeJs : 18.17.0
-* Npm : 8.5.0
+* Npm : 8.13.2
 * python 3.8 : This is needed for bundled libs
 
 # Getting the project ready
